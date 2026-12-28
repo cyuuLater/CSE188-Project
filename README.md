@@ -1,0 +1,1 @@
+A semester-long research project I worked on for my Natural Language Processing class at UC Merced. This project explores the robustness evaluation of three BERT-based toxicity models (toxic-bert, hateBERT, RoBERTa) under various stress conditions and different cultural domains.
